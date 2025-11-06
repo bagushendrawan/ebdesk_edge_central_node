@@ -1,0 +1,6 @@
+opencv_contrib_python==4.10.0.84
+opencv_python==4.11.0.86
+opencv_python_headless==4.11.0.86
+Requests==2.32.5
+ultralytics==8.3.187
+utils==1.0.2
